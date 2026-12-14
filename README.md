@@ -15,7 +15,7 @@ antigravity-sync/
 │   ├── interactive-auth-guardrail.md
 │   ├── software-verification-guardrail.md
 │   └── word-pptx-engineering-hygiene.md
-├── skills/                    # 20 個自訂與工作流 Skills
+├── skills/                    # 4 個實測常用／核心自訂 Skills
 ├── scripts/
 │   ├── backup-from-local.ps1  # 從本機最新設定備份回此 Repo
 │   └── restore-to-local.ps1   # 在新電腦還原設定並註冊 skills.json
@@ -49,21 +49,14 @@ antigravity-sync/
 | `software-verification-guardrail.md` | 依描述觸發 | 軟體／網頁修復前的全矩陣測試、中文輸入法（IME）邊界檢查與 README 同步 |
 | `word-pptx-engineering-hygiene.md` | 依描述觸發 | Word COM 無鎖定編輯、目錄／圖表目錄頁碼驗證、視覺優先簡報規範 |
 
-### 3. 自訂 Skills（`skills/`，共 20 個）
+### 3. 自訂 Skills（`skills/`，共 4 個）
 
-#### 核心與領域專用（5 個）
 - `agent-reliability`：長任務規劃、Checkpoint 與防卡死協議（被全域 `GEMINI.md` 直接點名引用）
 - `presentation-mastery`：PowerPoint 規劃、產生、轉圖驗證與修復
 - `academic-paper-mastery`：論文精讀、架構拆解、公式與實驗比較
-- `frontend-design`：明確視覺風格的前端介面實作
 - `ui-ux-pro-max`：UI/UX 設計系統、配色、字體與圖表規範
 
-#### Superpowers 工作流套件（15 個）
-- `using-superpowers`、`brainstorming`、`writing-plans`、`executing-plans`
-- `systematic-debugging`、`test-driven-development`、`verification-before-completion`
-- `subagent-driven-development`、`dispatching-parallel-agents`、`using-git-worktrees`
-- `requesting-code-review`、`receiving-code-review`、`finishing-a-development-branch`
-- `diagnosing-superpowers`、`writing-skills`
+> 註：其餘 16 個未實際使用或功能重疊的 Skills（`frontend-design` 與 Superpowers 套件 15 個）已從目前版本移除；若日後需要，可隨時從 Git 初始 commit `df5d680` 找回。
 
 ### 4. Plugins 清單（`plugins-manifest.json`）
 
@@ -142,9 +135,9 @@ git push
 
 ---
 
-## 進階技巧：用 `exclude` 精簡未使用的 Skills
+## 進階技巧：用 `exclude` 暫時停用特定 Skill
 
-Antigravity 會在每次對話開頭注入所有已註冊 Skill 的名稱與簡介（Progressive Disclosure）。如果你覺得某些 Superpowers 工作流 Skill 用不太到、想省下系統 Prompt 的 Token，可以編輯 `%USERPROFILE%\.gemini\config\skills.json`，加上 `exclude` 陣列，而不需要刪掉檔案：
+Antigravity 會在每次對話開頭注入所有已註冊 Skill 的名稱與簡介（Progressive Disclosure）。如果你日後有某個 Skill 想暫時停用、又不想刪掉檔案，可以編輯 `%USERPROFILE%\.gemini\config\skills.json`，加上 `exclude` 陣列：
 
 ```json
 {
@@ -152,9 +145,7 @@ Antigravity 會在每次對話開頭注入所有已註冊 Skill 的名稱與簡�
     {
       "path": "C:/Users/Shan/Desktop/ntut/ai_project/antigravity-sync/skills",
       "exclude": [
-        "using-superpowers",
-        "diagnosing-superpowers",
-        "writing-skills"
+        "<skill-folder-name>"
       ]
     }
   ]
