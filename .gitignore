@@ -1,0 +1,25 @@
+# Sensitive credentials, OAuth tokens, and runtime configs (NEVER commit)
+config.json
+*auth*.json
+token.json
+*oauth*
+*credentials*
+*.token
+*.env
+.env.*
+
+# Local Antigravity databases and conversation history
+*.db
+*.db-*
+*.pb
+*.pbtxt
+
+# Dependencies, caches, and OS artifacts
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local backup snapshots
+local-backups/

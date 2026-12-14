@@ -1,0 +1,72 @@
+{
+  "professional-academic": {
+    "name": "Professional Academic",
+    "bg": "FFFFFF",
+    "surface": "F4F6F9",
+    "primary": "1B365D",
+    "secondary": "4A607A",
+    "accent": "C85A17",
+    "text": "1E293B",
+    "muted": "64748B",
+    "border": "CBD5E1",
+    "fontTitle": "Microsoft JhengHei",
+    "fontBody": "Microsoft JhengHei",
+    "fontMono": "Consolas"
+  },
+  "minimal-modern": {
+    "name": "Minimal Modern",
+    "bg": "FFFFFF",
+    "surface": "F8FAFC",
+    "primary": "18181B",
+    "secondary": "3F3F46",
+    "accent": "2563EB",
+    "text": "18181B",
+    "muted": "71717A",
+    "border": "E4E4E7",
+    "fontTitle": "Microsoft JhengHei",
+    "fontBody": "Microsoft JhengHei",
+    "fontMono": "Consolas"
+  },
+  "corporate-business": {
+    "name": "Corporate Business",
+    "bg": "FFFFFF",
+    "surface": "F0F7F8",
+    "primary": "0F4C5C",
+    "secondary": "2B6CB0",
+    "accent": "D97706",
+    "text": "1A202C",
+    "muted": "4A5568",
+    "border": "CBD5E0",
+    "fontTitle": "Microsoft JhengHei",
+    "fontBody": "Microsoft JhengHei",
+    "fontMono": "Consolas"
+  },
+  "visual-storytelling": {
+    "name": "Visual Storytelling",
+    "bg": "0F172A",
+    "surface": "1E293B",
+    "primary": "F8FAFC",
+    "secondary": "94A3B8",
+    "accent": "F43F5E",
+    "text": "F1F5F9",
+    "muted": "94A3B8",
+    "border": "334155",
+    "fontTitle": "Microsoft JhengHei",
+    "fontBody": "Microsoft JhengHei",
+    "fontMono": "Consolas"
+  },
+  "research-presentation": {
+    "name": "Research Presentation",
+    "bg": "FFFFFF",
+    "surface": "F1F5F9",
+    "primary": "0F2942",
+    "secondary": "334155",
+    "accent": "059669",
+    "text": "0F172A",
+    "muted": "475569",
+    "border": "CBD5E1",
+    "fontTitle": "Microsoft JhengHei",
+    "fontBody": "Microsoft JhengHei",
+    "fontMono": "Consolas"
+  }
+}

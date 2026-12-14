@@ -1,0 +1,21 @@
+{
+  "note": "Do NOT sync auth.json, remote_auth.json, or OAuth tokens across devices. On a new device, install/enable these plugins via Antigravity Plugins Manager and sign in interactively.",
+  "plugins": [
+    {
+      "name": "chrome-devtools-plugin",
+      "description": "Chrome DevTools MCP integration (a11y debugging, cookie debugging, LCP optimization, memory leak debugging)"
+    },
+    {
+      "name": "gdrive",
+      "description": "Google Drive plugin (requires Google account sign-in via Plugins Manager on each device)"
+    },
+    {
+      "name": "gemini-api",
+      "description": "Gemini API CLI, SDK docs MCP, and media/live API skills"
+    },
+    {
+      "name": "vercel-plugin",
+      "description": "Vercel deployment, AI SDK, Flags, Sandbox, Storage, and framework guidance"
+    }
+  ]
+}

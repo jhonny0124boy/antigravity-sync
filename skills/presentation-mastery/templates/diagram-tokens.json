@@ -1,0 +1,102 @@
+{
+  "academic-conference": {
+    "name": "Academic Conference (Clean Navy & Slate)",
+    "canvas": {
+      "width": 13.333,
+      "height": 7.5,
+      "bg": "FFFFFF",
+      "marginX": 0.45,
+      "headerBottom": 1.05,
+      "footerTop": 6.95
+    },
+    "typography": {
+      "fontTitle": "Microsoft JhengHei",
+      "fontBody": "Microsoft JhengHei",
+      "fontMono": "Consolas",
+      "slideTitlePt": 22,
+      "slideSubtitlePt": 11.5,
+      "groupTitlePt": 11.5,
+      "nodeTitlePt": 11.5,
+      "nodeBodyPt": 10,
+      "edgeLabelPt": 9.5,
+      "legendPt": 9.5
+    },
+    "roles": {
+      "input": {
+        "label": "Input",
+        "fill": "EEF4FA",
+        "border": "4A76A8",
+        "titleColor": "1B365D",
+        "bodyColor": "334155",
+        "borderWidth": 1.25
+      },
+      "processing": {
+        "label": "Processing",
+        "fill": "F8FAFC",
+        "border": "64748B",
+        "titleColor": "1E293B",
+        "bodyColor": "475569",
+        "borderWidth": 1.0
+      },
+      "core": {
+        "label": "Core Module",
+        "fill": "EBF3FF",
+        "border": "1D4ED8",
+        "titleColor": "1E3A8A",
+        "bodyColor": "1E293B",
+        "borderWidth": 1.75
+      },
+      "output": {
+        "label": "Output",
+        "fill": "ECFDF5",
+        "border": "059669",
+        "titleColor": "065F46",
+        "bodyColor": "1E293B",
+        "borderWidth": 1.5
+      },
+      "external": {
+        "label": "External Component",
+        "fill": "FFFBEB",
+        "border": "D97706",
+        "titleColor": "92400E",
+        "bodyColor": "475569",
+        "borderWidth": 1.25,
+        "dashType": "dash"
+      },
+      "container": {
+        "label": "Module Group",
+        "fill": "F8FAFC",
+        "border": "CBD5E1",
+        "titleColor": "334155",
+        "borderWidth": 1.0,
+        "dashType": "solid"
+      }
+    },
+    "connectors": {
+      "primary": {
+        "color": "334155",
+        "width": 1.5,
+        "dashType": "solid"
+      },
+      "feedback": {
+        "color": "C85A17",
+        "width": 1.25,
+        "dashType": "dash"
+      },
+      "auxiliary": {
+        "color": "64748B",
+        "width": 1.0,
+        "dashType": "sysDot"
+      }
+    },
+    "spacing": {
+      "gridUnit": 0.05,
+      "nodeGapX": 0.35,
+      "nodeGapY": 0.22,
+      "containerPadX": 0.18,
+      "containerPadTop": 0.40,
+      "containerPadBottom": 0.18,
+      "cornerRadius": 0.08
+    }
+  }
+}
